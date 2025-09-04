@@ -23,12 +23,6 @@ A lightweight banking simulation app built with **React** and **Redux Toolkit** 
 
 ---
 
-## 📸 Screenshots  
-
-> _(Optional: Insert a screenshot or gif of your app here)_  
-
----
-
 ## 📦 Installation & Setup  
 
 ```bash
